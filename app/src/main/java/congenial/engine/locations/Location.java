@@ -1,3 +1,5 @@
+package congenial.engine.locations;
+
 public class Location {
     private final String id;
     private String name;
