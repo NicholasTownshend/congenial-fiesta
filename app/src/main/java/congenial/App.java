@@ -3,9 +3,12 @@
  */
 package congenial;
 
+import congenial.engine.locations.LocationRepository;
+
 public class App {
     public static void run() {
-        System.out.println("Hello world");
+        LocationRepository locRepo = LocationRepository.get();
+        locRepo.printAllLocations();
     }
 
     public static void main(String[] args) {
