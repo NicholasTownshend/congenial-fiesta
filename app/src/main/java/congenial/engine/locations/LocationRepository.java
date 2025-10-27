@@ -17,7 +17,7 @@ public class LocationRepository {
     private static final int ID_LENGTH = ID_TAG.length() + ID_NUM_LENGTH;
 
     private int locationCount;
-    private Map<String, Location> locations;
+    private Map<String, LocationImpl> locations;
 
     public LocationRepository() {
         loadRepository();
@@ -39,7 +39,7 @@ public class LocationRepository {
         String[] names = {"Aren", "Hissar", "Malaz City", "Darujhistan", "Bastion"};
         for (int i = 0; i < 5; i++) {
             String id = createLocationId();
-            Location loc = new Location(id, names[i]);
+            LocationImpl loc = new LocationImpl(id, names[i]);
             locations.put(id, loc);
         }
     }
@@ -50,7 +50,7 @@ public class LocationRepository {
     }
 
     public void printAllLocations() {
-        for (Location location : locations.values()) {
+        for (LocationImpl location : locations.values()) {
             String id = location.getId();
             String name = location.getName();
 
