@@ -28,3 +28,9 @@ application {
     // Define the main class for the application.
     mainClass = 'congenial.App'
 }
+
+tasks.named('run') {
+    standardInput = System.in
+    standardOutput = System.out
+    errorOutput = System.err
+}
